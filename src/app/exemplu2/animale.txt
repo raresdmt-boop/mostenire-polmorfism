@@ -1,0 +1,10 @@
+CAL,Equus_ferus_caballus,Marcu,4,520.0,true,Arab,40
+CAL,Equus_ferus_caballus,Dorin,4,480.5,true,PurSange,38
+CAL,Equus_ferus_caballus,Rares,4,510.3,true,Frizian,42
+CAL,Equus_ferus_caballus,Andrei,4,495.8,true,Lipitan,40
+CAL,Equus_ferus_caballus,Vlad,4,540.2,true,Husar,41
+PISICA,Felis_catus,Miti,4,4.3,true,Siameza,true,18
+PISICA,Felis_catus,Luna,4,5.1,true,Birmaneza,true,20
+PISICA,Felis_catus,Tomi,4,3.8,true,Persana,true,16
+PISICA,Felis_catus,Oscar,4,6.2,true,MaineCoon,true,22
+PISICA,Felis_catus,Kira,4,4.9,true,Bengaleza,true,19

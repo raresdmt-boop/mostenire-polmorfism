@@ -1,0 +1,10 @@
+PROGRAMATOR,Andrei Popescu,28,3.5,true
+PROGRAMATOR,Maria Ionescu,32,7.0,false
+PROGRAMATOR,Cristian Pavel,25,1.2,true
+PROGRAMATOR,Elena Stan,30,5.8,true
+PROGRAMATOR,Vlad Stoica,27,2.0,false
+MANAGER,Radu Mihai,45,20.0,true
+MANAGER,Ana Dumitru,39,12.5,false
+MANAGER,Mihai Georgescu,50,25.3,true
+MANAGER,Alina Voicu,41,15.0,true
+MANAGER,Ioana Petrescu,36,10.2,false

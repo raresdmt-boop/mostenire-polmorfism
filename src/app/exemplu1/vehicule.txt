@@ -1,0 +1,10 @@
+AVION,A320,Airbus,180,2.5,77000,2,6,false
+AVION,B737,Boeing,160,2.6,79000,2,6,false
+AVION,G650,Gulfstream,18,2.1,45000,2,8,true
+AVION,A380,Airbus,525,4.0,575000,2,22,false
+AVION,C172,Cessna,4,1.2,1100,2,3,false
+AVION,Falcon7X,Dassault,16,2.3,32000,2,8,true
+MASINA,Golf7,Volkswagen,5,1.6,1350,4,true
+MASINA,Logan,Dacia,5,1.4,1200,4,true
+MASINA,ModelS,Tesla,5,0.0,2100,4,false
+MASINA,Sprinter,Mercedes,3,2.2,2400,6,true

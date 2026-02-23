@@ -1,0 +1,10 @@
+FOTOLIU,FotoliuLux,12.5,Piele,Neagra
+FOTOLIU,FotoliuComod,10.2,Stofa,Albastra
+FOTOLIU,FotoliuRelax,15.0,Piele,Maro
+FOTOLIU,FotoliuElegant,13.8,Stofa,Gri
+FOTOLIU,FotoliuVintage,11.0,Lemn,Verde
+DULAP,DulapDormitor,75.0,Lemn,true
+DULAP,DulapBucatarie,60.5,Pal,false
+DULAP,DulapLiving,80.0,Lemn,true
+DULAP,DulapHol,50.0,Pal,false
+DULAP,DulapBirou,45.0,Lemn,true
